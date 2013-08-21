@@ -1,4 +1,3 @@
-# Intro to IPython Examples
 
 We are in the process of upgrading our example scripts to reside in [IPython notebooks](http://ipython.org). You can still run them as scripts if you like ([TODO: link to instructions](TODO)), but if you want to use them more interactively, it's easier with IPython.
 
