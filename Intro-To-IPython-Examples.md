@@ -4,4 +4,4 @@ We are in the process of upgrading our example scripts to reside in [IPython not
 
 Here are some notebooks that we've prepared. You can find more in the [examples folder](https://github.com/ctn-waterloo/nengo/tree/master/examples).  You can either browse the notebooks here as static html pages, or run them locally to actually modify the code snippets (type ``$ ipython notebook --pylab=inline`` in the nengo/examples folder.)
 
-* [Controlled Integrator](http://nbviewer.ipython.org/urls/raw.github.com/ctn-waterloo/nengo/master/examples/controlledintegrator.ipynb)
+* [Controlled Integrator](http://nbviewer.ipython.org/urls/raw.github.com/ctn-waterloo/nengo/master/examples/controlledintegrator.ipynb) - [Easy] Implements a 1-dimensional controlled integrator.
