@@ -1,1 +1,0 @@
-See the [list of pages](_pages)
