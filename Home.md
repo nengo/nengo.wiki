@@ -1,1 +1,0 @@
-Welcome to the nengo_sprint wiki!
