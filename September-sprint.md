@@ -1,4 +1,4 @@
-This page is for planning and organizing the spring on Sept 10-12.
+This page is for planning and organizing the sprint on Sept 10-12.
 
 ## Schedule
 
