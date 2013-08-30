@@ -17,3 +17,7 @@ This page is for planning and organizing the sprint on Sept 10-12.
 
 * [Pre-sprint](https://github.com/ctn-waterloo/nengo/issues?milestone=3&state=open)
 * [Sprint](https://github.com/ctn-waterloo/nengo/issues?milestone=2&state=open)
+
+# Discussion
+
+If you have any questions or comments with regards to the sprint, please ask in this section by editing this Wiki page!
