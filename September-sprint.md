@@ -8,7 +8,7 @@ This page is for planning and organizing the sprint on Sept 10-12.
 
 ## Pre-sprint reading
 
-* CTN git best practices (document in Google Drive; TODO: copy to a page here)
+* [Learn about `git` and review CTN `git` guidelines](Git)
 * Differences between the old and new APIs (TODO: issue #63)
 * Installation and getting started guide (TODO: issue #52)
 * First day tutorial; we'll go through this on the first day, but feel free to check it out first (TODO: issue #66)
