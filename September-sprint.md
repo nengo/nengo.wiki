@@ -2,9 +2,13 @@ This page is for planning and organizing the sprint on Sept 10-12.
 
 ## Schedule
 
-* Sept 10: New API orientation / tutorial for new members ([Issue #66](https://github.com/ctn-waterloo/nengo/issues/66))
+* Sept 10
+  * 9am - noon: New API orientation / tutorial for new members ([Issue #66](https://github.com/ctn-waterloo/nengo/issues/66))
+  * noon - 1:30pm: Lunch with CTN speaker, [Ian Bruce](http://www.ece.mcmaster.ca/~ibruce/)
+  * 1:30 - 3:15pm: Open hours in PAS2464 (bring your laptop and work on some stuff!)
+  * 3:30 - 4:30pm: CTN seminar
 * Sept 11: Converting examples to IPython notebooks ([Issue #53](https://github.com/ctn-waterloo/nengo/issues/53))
-* Sept 12: Working on [other issues](https://github.com/ctn-waterloo/nengo/issues?milestone=2&state=open), general hacking
+* Sept 12: [Open hours](https://github.com/ctn-waterloo/nengo/issues?milestone=2&state=open)
 
 ## Pre-sprint reading
 
