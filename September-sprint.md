@@ -4,6 +4,7 @@ This page is for planning and organizing the sprint on Sept 10-12.
 
 * Tuesday, Sept 10
   * 9am - noon: New API orientation / tutorial for new members ([Issue #66](https://github.com/ctn-waterloo/nengo/issues/66))
+    * Note: Try to Google Hangout in Oliver / Travis
   * noon - 1:30pm: Lunch with CTN speaker, [Ian Bruce](http://www.ece.mcmaster.ca/~ibruce/)
   * 1:30 - 3:15pm: Open hours in PAS2464 (bring your laptop and work on some stuff!)
   * 3:30 - 4:30pm: CTN seminar
