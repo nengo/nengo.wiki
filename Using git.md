@@ -1,4 +1,4 @@
-Nengo development happens on Github, which uses the [`git`](http://git-scm.com/) source code management tool. Everyone in the CTN has pull and push access to all of [our repositories](https://github.com/ctn-waterloo).
+Nengo development happens on Github, which uses the [`git`](http://git-scm.com/) source code management tool.
 
 ## Getting started
 
@@ -6,7 +6,7 @@ If you've never used `git` before, a good place to start (whether you've used ot
 
 ## Guidelines
 
-Since everyone in the lab has access to our repositories, we have to follow some rough guidelines in order to make development easier for everyone. These aren't hard and fast rules, but if you're considering going against these guidelines, talk to one of the more `git`-savvy lab members to see if your case is exceptional.
+Since Nengo developers have push access to our repositories, we have to follow some rough guidelines in order to make development easier for everyone. These aren't hard and fast rules, but if you're considering going against these guidelines, talk to one of the more `git`-savvy lab members to see if your case is exceptional.
 
 Positive version:
 
@@ -15,7 +15,7 @@ Positive version:
 3. Make a pull request when you want feedback on the work going on in your branch, or when you think your branch is ready to be merged into the `master` branch.
 4. Give other developers time to review your code; they will merge it into `master` as soon as possible.
 
-Harsh but direct version:
+Negative version:
 
 1. Don't commit directly to `master`!
 2. Don't write cryptic, uninformative commit messages with no line breaks!
