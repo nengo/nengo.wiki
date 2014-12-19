@@ -11,6 +11,8 @@ As a CTN member you can run the unit tests easily in a Windows virtual machine. 
 3. Merge or switch to branch `vagrant`.
 4. `./wintest.sh`
 
+The first time you do this the vagrant base box has to be downloaded and installed. The download requires authorization and you have to enter a password. Unfortunately, there will be no prompt asking you for a password. The cursor will just stay there on the screen and wait for your input. (Ask someone in the lab for the password.)
+
 That will run the unit tests with `tox`. When your finished with testing halt the virtual machine with `vagrant halt`.
 
 The virtual machine has Python versions 2.6, 2.7, 3.3, and 3.4 installed. None of them is in the path, thus you have to use full paths. Note that there is also a Python install by Cygwin which might be in the path. **Avoid** using it. It allows for some things (e.g. `os.statvfs`) which usually are not support by Python on Windows.
