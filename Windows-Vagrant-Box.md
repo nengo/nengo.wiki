@@ -1,9 +1,3 @@
-# Plots
-
-To activate the output of plots set the environment variable `NENGO_TEST_PLOT` to `1`. After running the tests the plots can be found in `nengo.simulator.plots`.
-
-# Windows Vagrant box
-
 As a CTN member you can run the unit tests easily in a Windows virtual machine. Follow these steps:
 
 1. Install [VirtualBox](https://www.virtualbox.org/).
