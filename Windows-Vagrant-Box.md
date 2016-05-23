@@ -1,1 +1,0 @@
-[See here.](https://github.com/ctn-waterloo/devscripts/tree/vagrant/vagrant)
